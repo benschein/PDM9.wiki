@@ -14,7 +14,7 @@ Monday | Wednesday
 2/22: _**Mid-Course Presentation**_ | 2/24:
 **UNIT 4: Business Fundamentals** | 
 2/29: Wireframing & Storyboarding  | 3/2:  Pricing & Financial Modeling
-3/7: Project Management & Product Specs   | 3/9: **CHRISTMAS - NO CLASS**
+3/7: Project Management & Product Specs   | 3/9:
 3/14: Technology for Product Managers | 3/16: Product Roadmap
 1/4: Go-To-Market Strategy and Product Marketing |
 **UNIT 5 Presentations & Next Steps** |
